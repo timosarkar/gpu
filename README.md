@@ -1,6 +1,6 @@
-# gpu
+# hyperion
 
-a primitive 2d gpu
+a primitive gpu
 
 ![screenshot](./assets/screenshot.png)
 
