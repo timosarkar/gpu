@@ -2,8 +2,6 @@
 
 a primitive gpu
 
-![screenshot](./assets/screenshot.png)
-
 ## wishlist
 - Command Processor
 - Vertex Transformer
